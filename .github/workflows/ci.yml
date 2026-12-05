@@ -27,6 +27,9 @@ jobs:
           mkdir -p "$(dirname "$TAP")"
           cp -R "$GITHUB_WORKSPACE" "$TAP"
 
+      - name: Trust tap
+        run: brew trust iris-ares/tap
+
       - name: Style
         run: brew style iris-ares/tap
 
